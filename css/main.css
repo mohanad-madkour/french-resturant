@@ -1,0 +1,390 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: al;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* .navbar {
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+
+.navbar-nav .nav-link {
+    color: #fff;
+    font-weight: 500;
+    padding: 10px 15px;
+    gap: 20px;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav {
+    display: flex;
+    gap: 50px;
+    font-size: 18px;
+}
+
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #f7c35f;
+}
+
+
+.navbar-brand img {
+    width: 150px;
+    height: auto;
+} */
+
+ .navbar {
+        background-color: transparent;
+        transition: background-color 0.3s ease;
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+    }
+
+    /* روابط النافبار */
+    .navbar-nav .nav-link {
+        color: #fff;
+        font-weight: 500;
+        padding: 10px 15px;
+        gap: 10px;
+        transition: color 0.3s ease;
+    }
+
+    .navbar-nav {
+        display: flex;
+        gap: 50px;
+        font-size: 18px;
+    }
+
+    /* الروابط عند المرور */
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+        color: #f7c35f;
+    }
+
+    /* شعار النافبار */
+    .navbar-brand img {
+        width: 100px;
+        height: 50px;
+    }
+
+    /* عند السحب - تغيير الخلفية ولون الروابط */
+    .navbar.scrolled {
+        background-color:#897758 !important;
+      
+    }
+
+    .navbar.scrolled .nav-link {
+         color: #ffffff  !important;
+    }
+
+    .navbar.scrolled .nav-link:hover,
+    .navbar.scrolled .nav-link.active {
+        color: #f7c35f !important;
+    }
+
+/* -------------------------------------------------------- */
+
+.hero-section {
+    background-image: url('../images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+    top: -24px;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+
+}
+
+.hero-section h1 {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 30px;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    margin-bottom: 30px;
+}
+
+.logo-img {
+    width: 400px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    
+    width: 150px;
+    height: 50px;
+    border-radius: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 200;
+    transition: 0.4s ease;
+}
+
+.buttons .one {
+    background-color: #c1ab84;
+    color: #fff;
+    margin-right: 10px;
+}
+
+.buttons .one:hover {
+    color: #2c2a27;
+    background-color: #fff;
+}
+
+.buttons .two:hover {
+    background-color: #8b8a8a;
+}
+
+
+.loader {
+    width: 30px;
+    height: 48px;
+    box-sizing: border-box;
+    border: 2px solid #fff;
+    position: relative;
+    border-radius: 50% 50% 50% 50% / 25% 25% 25% 25%;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.loader::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translate(-50%, 50%);
+    width: 7px;
+    height: 7px;
+    background: #FFF;
+    border-radius: 50%;
+    animation: fadeDown 2s ease-out infinite;
+}
+
+@keyframes fadeDown {
+    0% {
+        top: 0%;
+        opacity: 1;
+    }
+
+    100% {
+        top: 60%;
+        opacity: 0;
+    }
+}
+
+/* ---------------------------------------------------------------------- */
+.chef-img {
+    width: 500px;
+    height: 750px;
+    margin: auto;
+
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+
+h4 {
+    font-size: 30px;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    color: #c7ac7d;
+    margin-bottom: 20px;
+}
+
+.container p {
+    font-size: 20px;
+    color: rgb(103, 103, 103);
+    margin-left: 10px;
+    word-spacing: 2px;
+    margin-bottom: 20px;
+    line-height: 170%;
+
+}
+
+.chef i {
+    margin-right: 10px;
+    font-size: 24px;
+
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 50%;
+    color: #ffffff;
+    background-color: #c1ab84;
+    text-align: center;
+
+}
+
+
+.Reviewers .another {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.Reviewers .another i {
+    background-color: transparent;
+    color: #c7ac7d;
+    margin-right: 0;
+}
+
+
+/* ----------------------------------------------- */
+.dish-img {
+    width: 370px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.one {
+    background-color: #c1ab84;
+    color: #fff;
+    width: 150px;
+    height: 50px;
+    font-size: 16px;
+    border: none;
+    margin: auto;
+}
+
+.one:hover {
+    color: #2c2a27;
+    background-color: #bababa;
+}
+
+
+.interior-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.dishes-section {
+    background-color: #f8f9fa;
+}
+
+.dish-item {
+    margin-bottom: 40px;
+}
+
+.list-unstyled i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color:  #c1ab84;
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.contact-icons li {
+    display: flex;
+    align-items: center;
+}
+
+
+
+/* Footer general styling */
+.footer-area {
+    font-family: 'Arial', sans-serif;
+}
+
+/* Footer Top */
+.footer-top {
+    background-color: #353330;
+    color: #ccc;
+    padding: 60px 0;
+}
+
+.footer-top h5 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.footer-top p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.footer-links li,
+.footer-contacts li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer-links li i,
+.footer-contacts li i {
+    margin-right: 8px;
+    color: #cfcfcf;
+    background-color: transparent;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    background-color: #2c2a27;
+    padding: 60px 0px;
+    color: #aaa;
+    font-size: 14px;
+
+}
+
+.footer-bottom img {
+    width: 400px;
+    margin-bottom: 20px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin: 0 10px;
+    color: #ffffff;
+    background-color: #484540;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    font-size: 20px;
+    border-radius: 50%;
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+.social-icons a:hover {
+    background-color: #1d81fc;
+}
